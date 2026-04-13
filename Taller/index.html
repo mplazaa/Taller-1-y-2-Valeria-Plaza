@@ -1,0 +1,158 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>TV Series</title>
+
+  <link rel="stylesheet" href="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/css/bootstrap.min.css" />
+
+  <style>
+    body {
+      background-color: #ffffff;
+    }
+
+    .navbar {
+      background-color: #343a40;
+      padding: 10px 20px;
+    }
+
+    .navbar-brand {
+      color: #fff;
+      font-weight: 600;
+      font-size: 1.1rem;
+      display: flex;
+      align-items: center;
+      gap: 8px;
+    }
+
+    .navbar-brand img {
+      width: 28px;
+      height: 28px;
+    }
+
+    .main-container {
+      padding: 30px 20px;
+    }
+
+    .table thead th {
+      background-color: #343a40;
+      color: #ffffff;
+      border-color: #454d55;
+    }
+
+    .table tbody td {
+      vertical-align: middle;
+    }
+
+    .table tbody tr {
+      cursor: pointer;
+    }
+
+    .table tbody tr.table-active {
+      background-color: #e8f4f8;
+    }
+
+    .serie-link {
+      color: #343a40 !important;
+      text-decoration: none;
+    }
+
+    .serie-link:hover {
+      text-decoration: underline;
+    }
+
+    #average-seasons {
+      margin-top: 10px;
+      font-size: 0.95rem;
+      color: #555;
+    }
+
+    #serie-card .card {
+      border: 1px solid #dee2e6;
+      border-radius: 4px;
+    }
+
+    #serie-card .card-img-top {
+      object-fit: cover;
+      height: 200px;
+      border-radius: 4px 4px 0 0;
+    }
+
+    #serie-card .card-title {
+      font-weight: 700;
+      font-size: 1.1rem;
+      color: #222;
+    }
+
+    #serie-card .card-text {
+      font-size: 0.9rem;
+      color: #444;
+      line-height: 1.5;
+    }
+
+    #serie-card a {
+      font-size: 0.85rem;
+      color: #343a40 !important;
+      word-break: break-all;
+    }
+
+    .placeholder-card {
+      border: 1px dashed #ccc;
+      border-radius: 4px;
+      height: 200px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: #aaa;
+      font-size: 0.9rem;
+    }
+  </style>
+</head>
+<body>
+
+  <nav class="navbar navbar-dark">
+    <span class="navbar-brand">
+      TV Series
+    </span>
+  </nav>
+
+  <div class="container-fluid main-container">
+    <div class="row">
+
+      <div class="col-md-7">
+        <table class="table table-hover">
+          <thead>
+            <tr>
+              <th>#</th>
+              <th>Name</th>
+              <th>Channel</th>
+              <th>Seasons</th>
+            </tr>
+          </thead>
+          <tbody id="series-body">
+          </tbody>
+        </table>
+        <p id="average-seasons"></p>
+      </div>
+
+      <div class="col-md-5">
+        <div id="serie-card">
+          <div class="placeholder-card">
+            <span>← Click on a series to see details</span>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </div>
+
+  <script src="https://code.jquery.com/jquery-3.2.1.slim.min.js"></script>
+  <script src="https://maxcdn.bootstrapcdn.com/bootstrap/4.0.0/js/bootstrap.min.js"></script>
+
+  <script src="serie.js"></script>
+  <script src="Data.js"></script>
+  <script src="Main.js"></script>
+
+</body>
+</html>

@@ -1,0 +1,16 @@
+{
+  "compilerOptions": {
+    "target": "ES6",
+    "module": "None",
+    "outDir": "./",
+    "rootDir": "./",
+    "strict": true,
+    "sourceMap": true,
+    "ignoreDeprecations": "6.0"
+  },
+  "files": [
+    "serie.ts",
+    "Data.ts",
+    "Main.ts"
+  ]
+}
